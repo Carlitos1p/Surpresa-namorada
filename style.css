@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: Aril, sans-serif;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+}
+
+.inicio {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+}
+
+button {padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color: #ff4d6d;
+    cursor: pointer;
+}
+
+.surpresa {
+    display: none;
+    padding: 50px;
+}
+
+.centralizada {
+    display: block;
+    margin: 0 auto;
+
+}
+
+img {
+    border-radius: 15px;
+    margin: 10px;
+}
+
+.galeria {
+    display: block;
+    text-align: center;
+    margin: 20px 0;
+}
